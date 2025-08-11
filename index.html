@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+    <script src="../src/script/index.js"></script>
+    <link rel="stylesheet" href="../src/styles/style.css">
+    
+   
+</head>
+<body class="container-fluid">
+   <div id="container">
+
+         <h2>Verify Country Flag  And Number Format</h2>
+    <dl class="w-25">
+        <dt>Your country</dt>
+        <dd class="input-group">
+            <select id="1stCountry"class="form-select" onchange="countryChange()">
+                <option >Select Country</option>
+                <option >India</option>
+                <option >Us</option>
+                <option >Uk</option>
+                <option >America</option>
+                <option >Austria</option>
+                <option >BangleshDesh</option>
+                <option >China</option>
+                <option >Canada</option>
+                <option >Japan</option>
+                <option >NewZealand</option>
+                
+            </select>
+            <img src="" alt=""class="input-group-text"width="100"height="50"id="flag">
+        </dd>
+        <dt>Your Mobile</dt>
+        <dd>
+            <input type="text"class="form-control"id="txtmobile">
+        </dd>
+        <dd id="mblerror"></dd>
+
+    </dl>
+    <button class="btn btn-primary"onclick="registerClick()">Register</button>
+
+   </div>
+
+    
+</body>
+</html>
